@@ -996,6 +996,10 @@ a {
   max-width: 66ch;
 }
 
+.story-actions {
+  margin-top: 1.25rem;
+}
+
 .cta-box {
   text-align: center;
   padding: clamp(2.25rem, 5vw, 3.75rem) clamp(1.5rem, 3vw, 2.5rem);
@@ -1255,6 +1259,11 @@ dialog#screenshot-lightbox::backdrop {
   .story-card {
     flex-direction: column;
     text-align: center;
+  }
+
+  .story-actions {
+    display: flex;
+    justify-content: center;
   }
 
   .hero-chip {
