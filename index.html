@@ -51,7 +51,7 @@
       <nav id="primary-nav" class="site-nav" aria-label="Primary">
         <ul class="nav-list">
           <li><a href="#benefits">Features</a></li>
-          <li><a href="#try-strip">Trace &amp; Speak</a></li>
+          <li><a href="#try-strip">LIVE DEMO</a></li>
           <li><a href="#screenshots">App Tour</a></li>
           <li><a href="#sensory">Sensory Play</a></li>
           <li><a href="#platforms">iOS &amp; Android</a></li>
@@ -235,10 +235,10 @@
       <div class="container">
         <div class="kb-demo-header">
           <div>
-            <p class="section-kicker">Live Interactive Demo</p>
+            <p class="section-kicker">LIVE DEMO</p>
             <h2 id="try-heading">Try KALEboard right here</h2>
             <p class="section-subtitle">
-              Tap tiles to build a phrase • Tap any word in the top bar to remove it • Press Play to hear sequential speech • Tap ♥ to manage Favourites.
+              Tap tiles to build a phrase • Hold a tile or tap the bottom-left pencil icon for <strong>Trace &amp; Talk</strong> • Tap the Lock icon to resize tiles, icons &amp; labels.
             </p>
           </div>
           <div class="kb-header-controls">
@@ -287,6 +287,69 @@
           <!-- 3. Category Bar -->
           <div class="kb-category-bar" role="region" aria-label="Vocabulary categories">
             <div class="kb-pill-scroll" id="kb-categories-scroll"></div>
+            <div class="kb-cat-tools">
+              <button type="button" class="kb-lock-btn" id="kb-lock-btn" aria-expanded="false" aria-controls="kb-edit-panel" aria-label="Unlock layout editor">
+                <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="5" y="11" width="14" height="9" rx="2"/>
+                  <path d="M8 11V7.5a4 4 0 0 1 8 0V11"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- 3b. Edit Mode Layout Toolbar -->
+          <div class="kb-edit-panel" id="kb-edit-panel" hidden>
+            <div class="kb-edit-scroll">
+              <div class="kb-word-tile kb-c-blue kb-edit-preview" id="kb-edit-preview" aria-hidden="true">
+                <div class="kb-tile-body">
+                  <span class="kb-tile-icon"><span>🚂</span></span>
+                  <span class="kb-tile-label">Kaleb</span>
+                </div>
+              </div>
+
+              <div class="kb-edit-divider" aria-hidden="true"></div>
+
+              <div class="kb-edit-group">
+                <span class="kb-edit-title" id="kb-tile-step">Tile Size: 5/10</span>
+                <div class="kb-stepper">
+                  <button type="button" class="kb-step-btn" data-adjust="tile" data-op="dec" aria-label="Decrease tile size">−</button>
+                  <button type="button" class="kb-step-btn kb-step-reset" data-adjust="tile" data-op="reset" aria-label="Reset tile size">↺</button>
+                  <button type="button" class="kb-step-btn" data-adjust="tile" data-op="inc" aria-label="Increase tile size">+</button>
+                </div>
+              </div>
+
+              <div class="kb-edit-divider" aria-hidden="true"></div>
+
+              <div class="kb-edit-group">
+                <span class="kb-edit-title" id="kb-label-step">Label Size: 5/10</span>
+                <div class="kb-stepper">
+                  <button type="button" class="kb-step-btn" data-adjust="label" data-op="dec" aria-label="Decrease label size">−</button>
+                  <button type="button" class="kb-step-btn kb-step-reset" data-adjust="label" data-op="reset" aria-label="Reset label size">↺</button>
+                  <button type="button" class="kb-step-btn" data-adjust="label" data-op="inc" aria-label="Increase label size">+</button>
+                </div>
+              </div>
+
+              <div class="kb-edit-divider" aria-hidden="true"></div>
+
+              <div class="kb-edit-group">
+                <span class="kb-edit-title" id="kb-icon-step">Icon Size: 5/10</span>
+                <div class="kb-stepper">
+                  <button type="button" class="kb-step-btn" data-adjust="icon" data-op="dec" aria-label="Decrease icon size">−</button>
+                  <button type="button" class="kb-step-btn kb-step-reset" data-adjust="icon" data-op="reset" aria-label="Reset icon size">↺</button>
+                  <button type="button" class="kb-step-btn" data-adjust="icon" data-op="inc" aria-label="Increase icon size">+</button>
+                </div>
+              </div>
+
+              <div class="kb-edit-divider" aria-hidden="true"></div>
+
+              <div class="kb-edit-group">
+                <span class="kb-edit-title">Label Font</span>
+                <button type="button" class="kb-font-btn" data-adjust="font" data-op="next" aria-label="Cycle tile label font">
+                  <span aria-hidden="true">Aa</span>
+                  <span id="kb-font-label">Default</span>
+                </button>
+              </div>
+            </div>
           </div>
 
           <!-- 4. Main Word Tile Grid -->
@@ -719,7 +782,74 @@
     </div>
   </dialog>
 
-  <script src="kaleboard-data.js" defer></script>
-  <script src="script.js" defer></script>
+  <!-- Interactive Trace & Talk Modal Dialog -->
+  <dialog id="kb-trace-dialog" aria-labelledby="kb-trace-title">
+    <div class="kb-trace-shell">
+      <header class="kb-trace-topbar">
+        <button type="button" class="kb-trace-pill-btn" id="kb-trace-close" autofocus>
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm3.71 12.29a1 1 0 0 1-1.42 1.42L12 13.41l-2.29 2.3a1 1 0 0 1-1.42-1.42L10.59 12l-2.3-2.29a1 1 0 0 1 1.42-1.42L12 10.59l2.29-2.3a1 1 0 0 1 1.42 1.42L13.41 12l2.3 2.29z"/>
+          </svg>
+          <span>Done</span>
+        </button>
+
+        <div class="kb-trace-word-banner">
+          <span class="kb-trace-word-icon" id="kb-trace-word-icon" aria-hidden="true"></span>
+          <h1 id="kb-trace-title">Happy</h1>
+        </div>
+
+        <div class="kb-trace-top-actions">
+          <button type="button" class="kb-trace-circle-btn" id="kb-trace-speak" aria-label="Speak word again">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+              <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+              <path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>
+            </svg>
+          </button>
+          <button type="button" class="kb-trace-circle-btn" id="kb-trace-restart" aria-label="Restart tracing">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 12a9 9 0 1 0 3-6.7L3 8"/>
+              <path d="M3 3v5h5"/>
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <div class="kb-trace-toolbar">
+        <button type="button" class="kb-trace-mode-btn is-guided" id="kb-trace-mode-btn" aria-pressed="true">
+          <span id="kb-trace-mode-label">Guided</span>
+        </button>
+
+        <div class="kb-trace-brushes" role="group" aria-label="Brush style">
+          <button type="button" class="kb-brush-btn" data-brush="themeGradient" aria-label="Theme gradient brush" aria-pressed="false">🎨</button>
+          <button type="button" class="kb-brush-btn is-active" data-brush="rainbow" aria-label="Rainbow brush" aria-pressed="true">🌈</button>
+          <button type="button" class="kb-brush-btn" data-brush="sparkleGlitter" aria-label="Sparkle glitter brush" aria-pressed="false">✨</button>
+          <button type="button" class="kb-brush-btn" data-brush="slimeFluid" aria-label="Slime fluid brush" aria-pressed="false">🧪</button>
+          <button type="button" class="kb-brush-btn" data-brush="fireflyTrails" aria-label="Firefly trails brush" aria-pressed="false">🌟</button>
+          <button type="button" class="kb-brush-btn" data-brush="birthdayCake" aria-label="Birthday cake brush" aria-pressed="false">🎂</button>
+        </div>
+
+        <span class="kb-trace-pct" id="kb-trace-pct" aria-live="polite">0%</span>
+      </div>
+
+      <div class="kb-trace-stage" id="kb-trace-stage">
+        <canvas id="kb-trace-canvas" aria-label="Trace the word letters with your finger or mouse"></canvas>
+
+        <div class="kb-trace-celebrate" id="kb-trace-celebrate" hidden>
+          <div class="kb-trace-celebrate-card">
+            <div class="kb-trace-star" aria-hidden="true">★</div>
+            <h2>Awesome Spelling!</h2>
+            <p class="kb-trace-celebrate-word" id="kb-trace-celebrate-word"></p>
+            <div class="kb-trace-celebrate-actions">
+              <button type="button" class="kb-trace-again-btn" id="kb-trace-again">Trace Again</button>
+              <button type="button" class="kb-trace-done-btn" id="kb-trace-done">Done</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="assets/kb-runtime.min.js" defer></script>
 </body>
 </html>
