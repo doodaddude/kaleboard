@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KALEboard AAC | Kids’ Adaptive Language Engine for iOS &amp; Android</title>
+  <meta name="description" content="Give your child the power of voice, structure, and confidence with KALEboard — a next-generation AAC app for iOS and Android featuring custom boards, multi-user profiles, Trace &amp; Talk word tracing, Apple Personal Voice, First-Then schedules, and sensory play.">
+  <meta name="theme-color" content="#E4F3E3">
+
+  <!-- Open Graph & Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="KALEboard AAC — Kids’ Adaptive Language Engine">
+  <meta property="og:description" content="Adaptive AAC communication boards, Trace &amp; Talk word tracing, multi-user profiles with PIN lock, First-Then visual schedules, and sensory play for iOS and Android.">
+  <meta property="og:image" content="assets/og-banner.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="675">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="KALEboard AAC — iOS &amp; Android">
+  <meta name="twitter:description" content="Offline-first AAC app built for neurodivergent kids, families, SLPs, and educators.">
+  <meta name="twitter:image" content="assets/og-banner.jpg">
+
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#main-heading" class="skip-link visually-hidden">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="KALEboard home">
+        <picture>
+          <source srcset="assets/app-icon.webp" type="image/webp">
+          <img src="assets/app-icon.png" alt="" width="44" height="44" class="brand-icon">
+        </picture>
+        <span class="brand-wordmark">
+          <span class="k-orange">K</span><span class="k-blue">A</span><span class="k-pink">L</span><span class="k-green">E</span><span class="k-slate">board</span>
+        </span>
+        <span class="brand-badge">AAC</span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+      </button>
+
+      <nav id="primary-nav" class="site-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="#benefits">Features</a></li>
+          <li><a href="#try-strip">Trace &amp; Speak</a></li>
+          <li><a href="#screenshots">App Tour</a></li>
+          <li><a href="#sensory">Sensory Play</a></li>
+          <li><a href="#platforms">iOS &amp; Android</a></li>
+          <li><a href="#story">Our Story</a></li>
+        </ul>
+        <a href="#download" class="btn btn-primary btn-nav">Get KALEboard</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="main-heading">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            iOS &amp; Android • 100% Offline Ready
+          </p>
+          <h1 id="main-heading" tabindex="-1">
+            Give your child the power of <span class="accent-green">voice</span>, <span class="accent-blue">structure</span>, and <span class="accent-orange">confidence</span>.
+          </h1>
+          <p class="hero-lead">
+            <strong>KALEboard</strong> (Kids’ Adaptive Language Engine) is a next-generation Augmentative and Alternative Communication (AAC) app designed for neurodivergent children, autistic individuals, speech-language pathologists, and special educators.
+          </p>
+          <div class="hero-actions">
+            <a href="#download" class="btn btn-dark" data-store="ios">
+              <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3"/>
+              </svg>
+              <span>Download for iOS</span>
+            </a>
+            <a href="#download" class="btn btn-primary" data-store="android">
+              <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M3.61 1.814L13.793 12 3.61 22.186a1.48 1.48 0 0 1-.61-1.2V3.014c0-.51.23-.95.61-1.2zM14.85 13.06l2.92 2.92-10.76 6.13 7.84-9.05zm3.95-3.95l2.7 1.54c.67.38.67 1.35 0 1.73l-2.7 1.54-3.17-3.17 3.17-3.17v1.53zM7.01 1.89l10.76 6.13-2.92 2.92-7.84-9.05z"/>
+              </svg>
+              <span>Download for Android</span>
+            </a>
+            <a href="#screenshots" class="btn btn-ghost">See Real Screenshots</a>
+          </div>
+
+          <ul class="trust-pills" role="list">
+            <li>No Ads</li>
+            <li>No Tracking</li>
+            <li>Works Offline</li>
+            <li>Multi-Profile &amp; PIN Safe</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-card">
+            <picture>
+              <source srcset="assets/hero-child-tablet.webp" type="image/webp">
+              <img src="assets/hero-child-tablet.jpg"
+                   alt="Smiling child holding a tablet running KALEboard AAC with colour-coded communication tiles"
+                   width="896"
+                   height="1200"
+                   fetchpriority="high"
+                   class="hero-photo">
+            </picture>
+            <div class="hero-chip hero-chip-top">
+              <span class="chip-dot chip-orange" aria-hidden="true"></span>
+              11 Sentence Starters &amp; Custom Boards
+            </div>
+            <div class="hero-chip hero-chip-bottom">
+              <span class="chip-dot chip-green" aria-hidden="true"></span>
+              Hold Any Tile for Trace &amp; Talk
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Benefits Grid -->
+    <section id="benefits" class="section section-surface" aria-labelledby="benefits-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Everything Built In</p>
+          <h2 id="benefits-heading">Thoughtfully engineered for real families &amp; classrooms</h2>
+          <p class="section-subtitle">
+            Every core tool needed for expressive communication, visual structure, custom literacy, and sensory regulation—working offline out of the box.
+          </p>
+        </div>
+
+        <ul class="benefits-grid" role="list">
+          <li class="benefit-card reveal-on-scroll">
+            <div class="benefit-icon icon-blue" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="7" rx="1.5"/>
+                <rect x="14" y="3" width="7" height="7" rx="1.5"/>
+                <rect x="3" y="14" width="7" height="7" rx="1.5"/>
+                <rect x="14" y="14" width="7" height="7" rx="1.5"/>
+              </svg>
+            </div>
+            <h3>Colour-Coded AAC &amp; 11 Sentence Starters</h3>
+            <p>
+              Fast visual recognition across <strong>Feel, Want, Need, Think, Say, Do, Before &amp; After, Me, Ask, Friends, and Yes/No</strong> boards, paired with a natural sentence strip and Favourites tab.
+            </p>
+          </li>
+
+          <li class="benefit-card reveal-on-scroll">
+            <div class="benefit-icon icon-purple" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 20h9"/>
+                <path d="M16.5 3.5a2.121 2.121 0 1 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>
+              </svg>
+            </div>
+            <h3>Trace &amp; Talk Word Tracing</h3>
+            <p>
+              <strong>Hold any word tile to write the word out loud.</strong> Guided letter strokes, colourful brushes, and instant spoken feedback turn vocabulary into hands-on literacy practice.
+            </p>
+          </li>
+
+          <li class="benefit-card reveal-on-scroll">
+            <div class="benefit-icon icon-orange" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/>
+                <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+                <line x1="12" y1="19" x2="12" y2="22"/>
+              </svg>
+            </div>
+            <h3>Personal Voice &amp; Real Audio Clips</h3>
+            <p>
+              Supports <strong>iOS 17+ Apple Personal Voice</strong> so children hear a familiar loved one’s voice, plus fine-tuned pitch/speed controls and direct microphone recording on any word tile.
+            </p>
+          </li>
+
+          <li class="benefit-card reveal-on-scroll">
+            <div class="benefit-icon icon-pink" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <rect x="16" y="10" width="6" height="5" rx="1"/>
+                <path d="M17.5 10V8.5a1.5 1.5 0 0 1 3 0V10"/>
+              </svg>
+            </div>
+            <h3>Multi-User Profiles &amp; PIN Lock</h3>
+            <p>
+              Create separate profiles for siblings or therapy students—each with its own vocabulary, avatar, speech speed, and optional 4-digit PIN protection when switching users.
+            </p>
+          </li>
+
+          <li class="benefit-card reveal-on-scroll">
+            <div class="benefit-icon icon-green" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="4" y1="21" x2="4" y2="14"/>
+                <line x1="4" y1="10" x2="4" y2="3"/>
+                <line x1="12" y1="21" x2="12" y2="12"/>
+                <line x1="12" y1="8" x2="12" y2="3"/>
+                <line x1="20" y1="21" x2="20" y2="16"/>
+                <line x1="20" y1="12" x2="20" y2="3"/>
+                <line x1="1" y1="14" x2="7" y2="14"/>
+                <line x1="9" y1="8" x2="15" y2="8"/>
+                <line x1="17" y1="16" x2="23" y2="16"/>
+              </svg>
+            </div>
+            <h3>Live Layout &amp; Custom Boards</h3>
+            <p>
+              Tap the Lock icon to resize the Sentence Bar, Sentence Starters, and Category grid on the fly—adjust tile sizes, icons, fonts, and hide/unhide words effortlessly.
+            </p>
+          </li>
+
+          <li class="benefit-card reveal-on-scroll">
+            <div class="benefit-icon icon-teal" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 12 12 16 14"/>
+              </svg>
+            </div>
+            <h3>First-Then Visual Schedules &amp; Routines</h3>
+            <p>
+              Ease daily transitions with visual <strong>First-Then</strong> boards alongside full Morning, Hygiene, Mealtime, and Bedtime Routine grids in both portrait and landscape modes.
+            </p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Interactive Mini AAC Strip -->
+    <section id="try-strip" class="section" aria-labelledby="try-heading">
+      <div class="container">
+        <div class="demo-panel reveal-on-scroll">
+          <div class="demo-header">
+            <div>
+              <p class="section-kicker">Interactive Preview</p>
+              <h2 id="try-heading">Tap tiles to build &amp; speak a sentence</h2>
+            </div>
+            <p class="demo-tip">
+              <span class="tip-badge">In the app</span>
+              Press &amp; hold any tile to launch <strong>Trace &amp; Talk</strong> and write the word out loud.
+            </p>
+          </div>
+
+          <div class="sentence-strip" aria-label="Interactive sentence strip">
+            <div class="sentence-tokens" id="sentence-tokens">
+              <span class="sentence-placeholder">Tap tiles below to build a phrase…</span>
+            </div>
+            <div class="sentence-actions">
+              <button type="button" class="btn btn-primary btn-sm" id="btn-speak">
+                <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="5 3 19 12 5 21 5 3"/>
+                </svg>
+                <span>Speak</span>
+              </button>
+              <button type="button" class="btn btn-ghost btn-sm" id="btn-backspace">Backspace</button>
+              <button type="button" class="btn btn-ghost btn-sm" id="btn-clear">Clear</button>
+            </div>
+          </div>
+          <p id="speech-status" class="speech-status" aria-live="polite"></p>
+
+          <div class="demo-tiles" role="group" aria-label="Sample AAC vocabulary tiles">
+            <button type="button" class="aac-tile tile-blue" data-word="I want" data-emoji="👆">
+              <span class="tile-emoji" aria-hidden="true">👆</span>
+              <span class="tile-label">I want</span>
+            </button>
+            <button type="button" class="aac-tile tile-pink" data-word="I feel" data-emoji="❤️">
+              <span class="tile-emoji" aria-hidden="true">❤️</span>
+              <span class="tile-label">I feel</span>
+            </button>
+            <button type="button" class="aac-tile tile-yellow" data-word="happy" data-emoji="😊">
+              <span class="tile-emoji" aria-hidden="true">😊</span>
+              <span class="tile-label">Happy</span>
+            </button>
+            <button type="button" class="aac-tile tile-orange" data-word="more please" data-emoji="🙏">
+              <span class="tile-emoji" aria-hidden="true">🙏</span>
+              <span class="tile-label">More please</span>
+            </button>
+            <button type="button" class="aac-tile tile-green" data-word="play time" data-emoji="🛝">
+              <span class="tile-emoji" aria-hidden="true">🛝</span>
+              <span class="tile-label">Play time</span>
+            </button>
+            <button type="button" class="aac-tile tile-purple" data-word="help me" data-emoji="🛟">
+              <span class="tile-emoji" aria-hidden="true">🛟</span>
+              <span class="tile-label">Help me</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Real App Gallery Showcase (Dark Keynote Band) -->
+    <section id="screenshots" class="section section-dark" aria-labelledby="gallery-heading">
+      <div class="container">
+        <div class="gallery-top">
+          <div>
+            <p class="section-kicker kicker-light">Inside KALEboard</p>
+            <h2 id="gallery-heading">Multi-user profiles, custom boards &amp; adaptive views</h2>
+            <p class="gallery-subtitle">
+              Real app screens from phone and tablet layouts. Tap any screen to inspect full resolution.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter screenshots by category">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All Screens (7)</button>
+            <button type="button" class="filter-btn" data-filter="profiles" aria-pressed="false">Multi-User &amp; Profiles</button>
+            <button type="button" class="filter-btn" data-filter="boards" aria-pressed="false">Custom Boards &amp; Layout</button>
+            <button type="button" class="filter-btn" data-filter="routines" aria-pressed="false">Routines &amp; First-Then</button>
+          </div>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid">
+          <!-- Landscape: Multi-User PIN Switching -->
+          <article class="shot-card shot-wide" data-category="profiles">
+            <button type="button"
+                    class="shot-trigger"
+                    data-webp="assets/screen-pin-switching.webp"
+                    data-jpg="assets/screen-pin-switching.jpg"
+                    data-w="1024"
+                    data-h="472"
+                    data-title="Multi-User PIN-Protected Profile Switching"
+                    data-caption="Switch safely between family or classroom learners like Kaleb and Kato with optional 4-digit PIN locks protecting personalized boards and voice profiles.">
+              <div class="device-frame device-landscape">
+                <picture>
+                  <source srcset="assets/screen-pin-switching.webp" type="image/webp">
+                  <img src="assets/screen-pin-switching.jpg"
+                       alt="KALEboard multi-user profile switcher displaying PIN keypad to switch from Kaleb to Kato"
+                       width="1024"
+                       height="472"
+                       loading="lazy">
+                </picture>
+              </div>
+              <div class="shot-meta">
+                <span class="shot-tag">Multi-User</span>
+                <h3>PIN-Protected Profile Switching</h3>
+                <p>Keep each child’s vocabulary and preferences safe with optional PIN locks between profiles.</p>
+              </div>
+            </button>
+          </article>
+
+          <!-- Portrait: Parent Profile Management -->
+          <article class="shot-card shot-tall" data-category="profiles">
+            <button type="button"
+                    class="shot-trigger"
+                    data-webp="assets/screen-profile-management.webp"
+                    data-jpg="assets/screen-profile-management.jpg"
+                    data-w="472"
+                    data-h="1024"
+                    data-title="Parent Settings &amp; Profile Management"
+                    data-caption="Add unlimited learners, customize name pronunciation, set birth dates so age tiles update automatically, toggle profile PIN protection, and pick fun avatar icons.">
+              <div class="device-frame device-portrait">
+                <picture>
+                  <source srcset="assets/screen-profile-management.webp" type="image/webp">
+                  <img src="assets/screen-profile-management.jpg"
+                       alt="Parent Settings screen editing Kato's profile name, date of birth, pronunciation, PIN lock, and avatar icons"
+                       width="472"
+                       height="1024"
+                       loading="lazy">
+                </picture>
+              </div>
+              <div class="shot-meta">
+                <span class="shot-tag">Profiles</span>
+                <h3>Rich Profile Management</h3>
+                <p>Set pronunciation, birth dates, custom avatars, and individual PIN gates in Parent Settings.</p>
+              </div>
+            </button>
+          </article>
+
+          <!-- Landscape: Colour-Coded Favourites Board -->
+          <article class="shot-card shot-wide" data-category="boards">
+            <button type="button"
+                    class="shot-trigger"
+                    data-webp="assets/screen-favourites-board.webp"
+                    data-jpg="assets/screen-favourites-board.jpg"
+                    data-w="1024"
+                    data-h="472"
+                    data-title="Colour-Coded Favourites &amp; 11 Sentence Starters"
+                    data-caption="Quick access to top phrases alongside colour-coded categories and 11 sentence starter boards—Feel, Want, Need, Think, Say, Do, Before &amp; After, Me, Ask, Friends, and Yes/No.">
+              <div class="device-frame device-landscape">
+                <picture>
+                  <source srcset="assets/screen-favourites-board.webp" type="image/webp">
+                  <img src="assets/screen-favourites-board.jpg"
+                       alt="Landscape KALEboard AAC Favourites grid with colour-coded word tiles and 11 sentence starter categories"
+                       width="1024"
+                       height="472"
+                       loading="lazy">
+                </picture>
+              </div>
+              <div class="shot-meta">
+                <span class="shot-tag">Custom Boards</span>
+                <h3>Colour-Coded Vocabulary &amp; Starters</h3>
+                <p>Instantly scan Favourites, core categories, and 11 colour-coded sentence starters.</p>
+              </div>
+            </button>
+          </article>
+
+          <!-- Portrait: Live Layout & Tile Customization -->
+          <article class="shot-card shot-tall" data-category="boards">
+            <button type="button"
+                    class="shot-trigger"
+                    data-webp="assets/screen-layout-customization.webp"
+                    data-jpg="assets/screen-layout-customization.jpg"
+                    data-w="472"
+                    data-h="1024"
+                    data-title="On-the-Fly Layout &amp; Tile Customization"
+                    data-caption="Unlock edit mode to drag-resize bars, fine-tune tile dimensions, label sizes, icon scaling, and typography, add custom photos onto tiles, or hide/unhide words with one tap.">
+              <div class="device-frame device-portrait">
+                <picture>
+                  <source srcset="assets/screen-layout-customization.webp" type="image/webp">
+                  <img src="assets/screen-layout-customization.jpg"
+                       alt="KALEboard edit mode showing bar resizing handle, tile/label/icon size sliders, custom photo tiles, and hide/unhide controls"
+                       width="472"
+                       height="1024"
+                       loading="lazy">
+                </picture>
+              </div>
+              <div class="shot-meta">
+                <span class="shot-tag">Customization</span>
+                <h3>Live Layout &amp; Tile Controls</h3>
+                <p>Drag to resize bars, adjust tile/icon/text sizes, attach real photos, and hide or unhide tiles.</p>
+              </div>
+            </button>
+          </article>
+
+          <!-- Portrait: First-Then Board -->
+          <article class="shot-card shot-tall" data-category="routines">
+            <button type="button"
+                    class="shot-trigger"
+                    data-webp="assets/screen-first-then.webp"
+                    data-jpg="assets/screen-first-then.jpg"
+                    data-w="472"
+                    data-h="1024"
+                    data-title="First-Then Visual Transition Board"
+                    data-caption="Reduce anxiety around transitions by clearly showing what comes First (Clean toys) and Then (Play time) with a one-tap spoken prompt.">
+              <div class="device-frame device-portrait">
+                <picture>
+                  <source srcset="assets/screen-first-then.webp" type="image/webp">
+                  <img src="assets/screen-first-then.jpg"
+                       alt="First-Then visual schedule overlay showing Clean toys followed by Play time with green play button"
+                       width="472"
+                       height="1024"
+                       loading="lazy">
+                </picture>
+              </div>
+              <div class="shot-meta">
+                <span class="shot-tag">Transitions</span>
+                <h3>First-Then Visual Schedule</h3>
+                <p>Set clear, calming visual expectations for smooth everyday transitions.</p>
+              </div>
+            </button>
+          </article>
+
+          <!-- Portrait: Vertical Routines Support -->
+          <article class="shot-card shot-tall" data-category="routines">
+            <button type="button"
+                    class="shot-trigger"
+                    data-webp="assets/screen-routines-portrait.webp"
+                    data-jpg="assets/screen-routines-portrait.jpg"
+                    data-w="472"
+                    data-h="1024"
+                    data-title="Portrait One-Handed Routine Board"
+                    data-caption="Dedicated vertical phone layout puts 35+ everyday routine tiles—Wake up, Brush teeth, Potty time, Meals, Backpack—right under the thumb.">
+              <div class="device-frame device-portrait">
+                <picture>
+                  <source srcset="assets/screen-routines-portrait.webp" type="image/webp">
+                  <img src="assets/screen-routines-portrait.jpg"
+                       alt="Vertical portrait view of KALEboard Routines grid with Wake up, Go to sleep, Brush teeth, and daily tasks"
+                       width="472"
+                       height="1024"
+                       loading="lazy">
+                </picture>
+              </div>
+              <div class="shot-meta">
+                <span class="shot-tag">Portrait Mode</span>
+                <h3>Vertical Phone Support</h3>
+                <p>Comfortable one-handed portrait layout built for quick on-the-go communication.</p>
+              </div>
+            </button>
+          </article>
+
+          <!-- Landscape: Widescreen Daily Routines -->
+          <article class="shot-card shot-wide" data-category="routines">
+            <button type="button"
+                    class="shot-trigger"
+                    data-webp="assets/screen-routines-landscape.webp"
+                    data-jpg="assets/screen-routines-landscape.jpg"
+                    data-w="1024"
+                    data-h="472"
+                    data-title="Widescreen Tablet &amp; Landscape Routines"
+                    data-caption="Maximize visible tiles per screen across iPad, Android tablets, and landscape phones—making 10 columns of routine cards effortless to scan and tap.">
+              <div class="device-frame device-landscape">
+                <picture>
+                  <source srcset="assets/screen-routines-landscape.webp" type="image/webp">
+                  <img src="assets/screen-routines-landscape.jpg"
+                       alt="Landscape widescreen view of KALEboard Routines board showing 10 columns of daily routine tiles"
+                       width="1024"
+                       height="472"
+                       loading="lazy">
+                </picture>
+              </div>
+              <div class="shot-meta">
+                <span class="shot-tag">Tablet &amp; Landscape</span>
+                <h3>Adaptive Widescreen Grids</h3>
+                <p>Scales seamlessly to wide phones and tablets so kids never hunt across extra pages.</p>
+              </div>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sensory & Educational Play -->
+    <section id="sensory" class="section section-surface" aria-labelledby="sensory-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Sensory Regulation &amp; Engagement</p>
+          <h2 id="sensory-heading">11 built-in sensory &amp; educational activities</h2>
+          <p class="section-subtitle">
+            Give kids calming sensory breaks and functional vocabulary practice without ever leaving a safe, ad-free environment.
+          </p>
+        </div>
+
+        <div class="pet-spotlight reveal-on-scroll">
+          <div class="pet-badge" aria-hidden="true">🐾</div>
+          <div>
+            <h3>Virtual Pet: Talk, Play &amp; Care</h3>
+            <p>
+              Use everyday functional words to feed, play with, and care for an adorable virtual companion. <strong>Rename the pet to match your real family pet</strong>—and KALEboard automatically updates built-in vocabulary tiles so your child can practice saying their name!
+            </p>
+          </div>
+        </div>
+
+        <ul class="sensory-grid" role="list">
+          <li class="sensory-chip"><span aria-hidden="true">🎹</span> Real-Time Piano Keyboard</li>
+          <li class="sensory-chip"><span aria-hidden="true">🫧</span> Bubble Pop</li>
+          <li class="sensory-chip"><span aria-hidden="true">🎈</span> Balloon Pop</li>
+          <li class="sensory-chip"><span aria-hidden="true">⏳</span> Sand Simulator</li>
+          <li class="sensory-chip"><span aria-hidden="true">🌦️</span> Weather Explorer</li>
+          <li class="sensory-chip"><span aria-hidden="true">🏀</span> Basketball Hoops</li>
+          <li class="sensory-chip"><span aria-hidden="true">🐠</span> Virtual Aquarium</li>
+          <li class="sensory-chip"><span aria-hidden="true">🪐</span> Planets Explorer</li>
+          <li class="sensory-chip"><span aria-hidden="true">🎨</span> Creative Drawing Canvas</li>
+          <li class="sensory-chip"><span aria-hidden="true">👾</span> Floating Monster Friends</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- iOS & Android Platform Parity + Privacy Promise -->
+    <section id="platforms" class="section" aria-labelledby="platforms-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Cross-Platform Parity</p>
+          <h2 id="platforms-heading">Built natively for iOS &amp; Android</h2>
+          <p class="section-subtitle">
+            Use KALEboard on the phones and tablets your family or school already owns—even mix iOS and Android devices with cloud backup &amp; sync.
+          </p>
+        </div>
+
+        <div class="platform-grid">
+          <article class="platform-card reveal-on-scroll">
+            <div class="platform-head">
+              <span class="platform-badge badge-ios">iOS &amp; iPadOS</span>
+              <h3>iPhone &amp; iPad</h3>
+            </div>
+            <ul class="check-list" role="list">
+              <li>Native <strong>iOS 17+ Apple Personal Voice</strong> integration</li>
+              <li><strong>iCloud Drive</strong> &amp; Google Drive board backup &amp; sync</li>
+              <li>Home Screen Quick Actions (Favourites, Drawing, First-Then, Constellations)</li>
+              <li>Portrait, landscape, and large-grid iPad layouts</li>
+            </ul>
+          </article>
+
+          <article class="platform-card reveal-on-scroll">
+            <div class="platform-head">
+              <span class="platform-badge badge-android">Android</span>
+              <h3>Android Phones &amp; Tablets</h3>
+            </div>
+            <ul class="check-list" role="list">
+              <li><strong>Google Drive</strong> cloud backup &amp; cross-device board sync</li>
+              <li>Full feature parity: 11 Sentence Starters, Trace &amp; Talk, Virtual Pet &amp; Sensory Play</li>
+              <li>Custom real-life microphone clips, camera photos &amp; voice pitch/speed tuning</li>
+              <li>Responsive layouts for phones, foldables, and classroom tablets</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="privacy-banner reveal-on-scroll" aria-labelledby="privacy-heading">
+          <div class="privacy-icon" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              <path d="m9 12 2 2 4-4"/>
+            </svg>
+          </div>
+          <div class="privacy-copy">
+            <h3 id="privacy-heading">Your family’s communication stays 100% private.</h3>
+            <p>
+              Works completely offline · Zero ads · Zero analytics tracking · No personal info collected · No voice recordings uploaded · No data sold or shared.
+            </p>
+          </div>
+          <a href="https://github.com/doodaddude/kaleboard.privacy" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+            Read Privacy Policy
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Story Section -->
+    <section id="story" class="section section-surface" aria-labelledby="story-heading">
+      <div class="container">
+        <div class="story-card reveal-on-scroll">
+          <picture>
+            <source srcset="assets/app-icon.webp" type="image/webp">
+            <img src="assets/app-icon.png" alt="KALEboard app icon" width="128" height="128" loading="lazy" class="story-icon">
+          </picture>
+          <div>
+            <p class="section-kicker">Our Story</p>
+            <h2 id="story-heading">Created for Kaleb. Built for every child.</h2>
+            <p>
+              KALEboard was originally created for a wonderful boy named Kaleb—to give him an intuitive, joyful, customizable voice that grows right alongside him. Our mission is simple: help every child communicate with confidence, structure, and independence.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download / CTA Section -->
+    <section id="download" class="section" aria-labelledby="download-heading">
+      <div class="container">
+        <div class="cta-box reveal-on-scroll">
+          <img src="assets/kaleboard-pill-logo.png" alt="KALEboard AAC for Kids" width="320" height="72" loading="lazy" class="cta-logo">
+          <h2 id="download-heading">Ready to empower your child’s voice?</h2>
+          <p>
+            Get KALEboard AAC on iPhone, iPad, or Android—complete with offline communication boards, Trace &amp; Talk word tracing, multi-user profiles, and sensory play.
+          </p>
+          <div class="cta-buttons">
+            <!-- Replace #app-store-link and #google-play-link with your live store URLs when ready -->
+            <a href="#download" class="btn btn-dark" id="app-store-link" aria-describedby="store-note">
+              <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3"/>
+              </svg>
+              <span>App Store (iOS &amp; iPadOS)</span>
+            </a>
+            <a href="#download" class="btn btn-primary" id="google-play-link" aria-describedby="store-note">
+              <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M3.61 1.814L13.793 12 3.61 22.186a1.48 1.48 0 0 1-.61-1.2V3.014c0-.51.23-.95.61-1.2zM14.85 13.06l2.92 2.92-10.76 6.13 7.84-9.05zm3.95-3.95l2.7 1.54c.67.38.67 1.35 0 1.73l-2.7 1.54-3.17-3.17 3.17-3.17v1.53zM7.01 1.89l10.76 6.13-2.92 2.92-7.84-9.05z"/>
+              </svg>
+              <span>Google Play (Android)</span>
+            </a>
+          </div>
+          <p id="store-note" class="store-note">
+            Search <strong>“KALEboard AAC”</strong> in the Apple App Store or Google Play Store on your device.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-wordmark">
+          <span class="k-orange">K</span><span class="k-blue">A</span><span class="k-pink">L</span><span class="k-green">E</span><span class="k-slate">board</span>
+        </span>
+        <p>Kids’ Adaptive Language Engine — Offline-first AAC for iOS &amp; Android.</p>
+      </div>
+      <nav aria-label="Legal and support">
+        <ul class="footer-links">
+          <li><a href="https://github.com/doodaddude/kaleboard.privacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a></li>
+          <li><a href="https://github.com/doodaddude/kaleboard.privacy/blob/main/Terms%20of%20Service%20EULA" target="_blank" rel="noopener noreferrer">Terms of Service (EULA)</a></li>
+          <li><a href="#benefits">Features</a></li>
+          <li><a href="#screenshots">Screenshots</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Native Lightbox Dialog with light-dismiss & Safari fallback -->
+  <dialog id="screenshot-lightbox" closedby="any" aria-labelledby="lightbox-title">
+    <div class="lightbox-surface">
+      <div class="lightbox-bar">
+        <div>
+          <h2 id="lightbox-title" class="lightbox-heading">App Screenshot</h2>
+          <p id="lightbox-caption" class="lightbox-caption"></p>
+        </div>
+        <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close screenshot preview">
+          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+      <div class="lightbox-media">
+        <img id="lightbox-img"
+             src="assets/screen-favourites-board.jpg"
+             alt=""
+             width="1024"
+             height="472"
+             fetchpriority="low">
+      </div>
+    </div>
+  </dialog>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
