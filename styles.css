@@ -4,7 +4,7 @@
    ========================================================================== */
 
 :root {
-  --bg-mint: #e8f4e7;
+  --bg-mint: #dbecd9;
   --bg-cream: #f7fbf7;
   --surface: #ffffff;
   --surface-soft: #f0f7ef;
@@ -130,7 +130,7 @@ a {
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(238, 248, 237, 0.88);
+  background: rgba(219, 236, 217, 0.90);
   backdrop-filter: blur(14px);
   border-bottom: 1px solid rgba(23, 141, 67, 0.14);
 }
@@ -280,14 +280,19 @@ a {
 
 /* Hero */
 .hero {
-  padding-block: clamp(2.5rem, 5vw, 4.75rem) clamp(3rem, 6vw, 5.25rem);
+  background: #dbecd9;
+  padding-block: clamp(2.25rem, 4.5vw, 4rem) 0;
 }
 
 .hero-grid {
   display: grid;
   grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
-  align-items: center;
+  align-items: end;
   gap: clamp(2rem, 4vw, 3.75rem);
+}
+
+.hero-copy {
+  padding-bottom: clamp(2.75rem, 5vw, 4.5rem);
 }
 
 .hero-copy,
@@ -365,17 +370,24 @@ a {
 
 .hero-card {
   position: relative;
-  border-radius: var(--radius-lg);
-  background: #dbecd9;
-  border: 2px solid #ffffff;
-  box-shadow: var(--shadow-hover);
-  overflow: hidden;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  overflow: visible;
 }
 
 .hero-photo {
+  display: block;
   width: 100%;
   height: auto;
   object-fit: cover;
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, black 10%, black 92%, transparent 100%),
+    linear-gradient(to bottom, transparent 0%, black 8%, black 100%);
+  -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(to right, transparent 0%, black 10%, black 92%, transparent 100%),
+    linear-gradient(to bottom, transparent 0%, black 8%, black 100%);
+  mask-composite: intersect;
 }
 
 .hero-chip {
@@ -395,13 +407,13 @@ a {
 }
 
 .hero-chip-top {
-  top: 16px;
-  left: 16px;
+  top: 24px;
+  left: 0;
 }
 
 .hero-chip-bottom {
-  right: 16px;
-  bottom: 16px;
+  right: 8px;
+  bottom: 24px;
 }
 
 .chip-dot {
@@ -1527,6 +1539,10 @@ dialog#screenshot-lightbox::backdrop {
   .story-actions {
     display: flex;
     justify-content: center;
+  }
+
+  .hero-copy {
+    padding-bottom: 1.25rem;
   }
 
   .hero-chip {
