@@ -230,65 +230,72 @@
       </div>
     </section>
 
-    <!-- Interactive Mini AAC Strip -->
+    <!-- 1:1 Interactive KALEboard iOS Simulator -->
     <section id="try-strip" class="section" aria-labelledby="try-heading">
       <div class="container">
-        <div class="demo-panel reveal-on-scroll">
-          <div class="demo-header">
-            <div>
-              <p class="section-kicker">Interactive Preview</p>
-              <h2 id="try-heading">Tap tiles to build &amp; speak a sentence</h2>
-            </div>
-            <p class="demo-tip">
-              <span class="tip-badge">In the app</span>
-              Press &amp; hold any tile to launch <strong>Trace &amp; Talk</strong> and write the word out loud.
+        <div class="kb-demo-header">
+          <div>
+            <p class="section-kicker">Live Interactive Demo</p>
+            <h2 id="try-heading">Try KALEboard right here</h2>
+            <p class="section-subtitle">
+              Tap tiles to build a phrase • Tap any word in the top bar to remove it • Press Play to hear sequential speech • Tap ♥ to manage Favourites.
             </p>
           </div>
-
-          <div class="sentence-strip" aria-label="Interactive sentence strip">
-            <div class="sentence-tokens" id="sentence-tokens">
-              <span class="sentence-placeholder">Tap tiles below to build a phrase…</span>
-            </div>
-            <div class="sentence-actions">
-              <button type="button" class="btn btn-primary btn-sm" id="btn-speak">
-                <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-                  <polygon points="5 3 19 12 5 21 5 3"/>
-                </svg>
-                <span>Speak</span>
-              </button>
-              <button type="button" class="btn btn-ghost btn-sm" id="btn-backspace">Backspace</button>
-              <button type="button" class="btn btn-ghost btn-sm" id="btn-clear">Clear</button>
-            </div>
-          </div>
-          <p id="speech-status" class="speech-status" aria-live="polite"></p>
-
-          <div class="demo-tiles" role="group" aria-label="Sample AAC vocabulary tiles">
-            <button type="button" class="aac-tile tile-blue" data-word="I want" data-emoji="👆">
-              <span class="tile-emoji" aria-hidden="true">👆</span>
-              <span class="tile-label">I want</span>
-            </button>
-            <button type="button" class="aac-tile tile-pink" data-word="I feel" data-emoji="❤️">
-              <span class="tile-emoji" aria-hidden="true">❤️</span>
-              <span class="tile-label">I feel</span>
-            </button>
-            <button type="button" class="aac-tile tile-yellow" data-word="happy" data-emoji="😊">
-              <span class="tile-emoji" aria-hidden="true">😊</span>
-              <span class="tile-label">Happy</span>
-            </button>
-            <button type="button" class="aac-tile tile-orange" data-word="more please" data-emoji="🙏">
-              <span class="tile-emoji" aria-hidden="true">🙏</span>
-              <span class="tile-label">More please</span>
-            </button>
-            <button type="button" class="aac-tile tile-green" data-word="play time" data-emoji="🛝">
-              <span class="tile-emoji" aria-hidden="true">🛝</span>
-              <span class="tile-label">Play time</span>
-            </button>
-            <button type="button" class="aac-tile tile-purple" data-word="help me" data-emoji="🛟">
-              <span class="tile-emoji" aria-hidden="true">🛟</span>
-              <span class="tile-label">Help me</span>
+          <div class="kb-header-controls">
+            <button type="button" class="btn btn-ghost btn-sm" id="kb-theme-toggle" aria-pressed="false">
+              <span id="kb-theme-label">Switch to Light Mode</span>
             </button>
           </div>
         </div>
+
+        <div class="kb-sim" id="kb-sim" role="region" aria-label="Interactive KALEboard AAC interface">
+          <!-- 1. Sentence Building Bar -->
+          <div class="kb-sentence-bar">
+            <div class="kb-avatar-box" title="Active Profile: Kaleb">
+              <span class="kb-avatar-emoji" aria-hidden="true">🚂</span>
+              <span class="kb-avatar-name">Kaleb</span>
+            </div>
+
+            <div class="kb-sentence-tokens" id="kb-sentence-tokens" aria-label="Sentence building strip">
+              <span class="kb-placeholder">Tap tiles below to build a sentence…</span>
+            </div>
+
+            <div class="kb-sentence-actions">
+              <button type="button" class="kb-strip-btn kb-btn-backspace" id="kb-btn-backspace" aria-label="Backspace last word" disabled>
+                <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M21 5H8.53c-.64 0-1.25.31-1.63.84L2.27 12l4.63 6.16c.38.53.99.84 1.63.84H21c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm-3.3 10.29a.996.996 0 1 1-1.41 1.41L14 14.41l-2.29 2.29a.996.996 0 1 1-1.41-1.41L12.59 13l-2.29-2.29a.996.996 0 1 1 1.41-1.41L14 11.59l2.29-2.29a.996.996 0 1 1 1.41 1.41L15.41 13l2.29 2.29z"/>
+                </svg>
+              </button>
+              <button type="button" class="kb-strip-btn kb-btn-clear" id="kb-btn-clear" aria-label="Clear sentence" disabled>
+                <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm3.71 12.29a1 1 0 0 1-1.42 1.42L12 13.41l-2.29 2.3a1 1 0 0 1-1.42-1.42L10.59 12l-2.3-2.29a1 1 0 0 1 1.42-1.42L12 10.59l2.29-2.3a1 1 0 0 1 1.42 1.42L13.41 12l2.3 2.29z"/>
+                </svg>
+              </button>
+              <button type="button" class="kb-strip-btn kb-btn-play" id="kb-btn-play" aria-label="Play full sentence" disabled>
+                <svg aria-hidden="true" width="54" height="54" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6.5 4.5-6.5 4.5z"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- 2. Sentence Starters Bar -->
+          <div class="kb-starters-bar" role="region" aria-label="Sentence starters">
+            <div class="kb-pill-scroll" id="kb-starters-scroll"></div>
+          </div>
+
+          <!-- 3. Category Bar -->
+          <div class="kb-category-bar" role="region" aria-label="Vocabulary categories">
+            <div class="kb-pill-scroll" id="kb-categories-scroll"></div>
+          </div>
+
+          <!-- 4. Main Word Tile Grid -->
+          <div class="kb-grid-viewport" id="kb-grid-viewport">
+            <div class="kb-tile-grid" id="kb-tile-grid" role="group" aria-label="Word tiles"></div>
+          </div>
+        </div>
+
+        <p id="speech-status" class="speech-status" aria-live="polite"></p>
       </div>
     </section>
 
@@ -712,6 +719,7 @@
     </div>
   </dialog>
 
+  <script src="kaleboard-data.js" defer></script>
   <script src="script.js" defer></script>
 </body>
 </html>
